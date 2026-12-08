@@ -11,7 +11,7 @@ All the text, links and images are in **`src/content.js`**. Search that file for
 - LinkedIn URL
 - CodeQuest demo video (YouTube video ID) and screenshots
 - CodeQuest case study: result and what I learned
-- CV: put the PDF at `public/cv.pdf`
+
 
 To add an image, put it in `src/assets/`, import it at the top of `content.js`, and use the imported name instead of `null`. Images are best as `.webp` or `.jpg`, about 1600 px wide at most.
 
@@ -69,7 +69,7 @@ src/
 public/
 ├── favicon.svg
 ├── og.png                  # link-preview image (1200 x 630)
-└── cv.pdf                  # add this
+└── LIM_WEI_SHENG_CV.pdf    # CV for the Download CV buttons
 ```
 
 ## Notes

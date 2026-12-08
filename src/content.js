@@ -38,8 +38,8 @@ export const site = {
     { src: portrait4, alt: 'Wilson on a waterfront at night' },
   ],
   linkedin: 'https://www.linkedin.com/in/lim-wei-sheng-21009625b/',
-  cv: './cv.pdf', // the file in public/cv.pdf
-  source: 'https://github.com/WoodyL26/portfolio', // TODO: change if your repo has another name
+  cv: './LIM_WEI_SHENG_CV.pdf', // the file in public/
+  source: 'https://github.com/WoodyL26/woodyl26.github.io',
 }
 
 // The café-style order ticket that sits on the corner of the hero photo.
