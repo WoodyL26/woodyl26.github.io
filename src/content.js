@@ -13,6 +13,10 @@ import cqVideo from './assets/projects/cq-demo.mp4'
 import cqPoster from './assets/projects/cq-demo-poster.webp'
 import cqCover from './assets/projects/cq-cover.webp'
 import cqPhone from './assets/projects/cq-phone.webp'
+import fspCover from './assets/projects/fsp-cover.webp'
+import fspPhone from './assets/projects/fsp-phone.webp'
+import fspVideo from './assets/projects/fsp-demo.mp4'
+import fspPoster from './assets/projects/fsp-demo-poster.webp'
 import notesVideo from './assets/projects/notes-demo.mp4'
 import notesPoster from './assets/projects/notes-demo-poster.webp'
 
@@ -166,6 +170,54 @@ export const projects = [
         'The client is never a security boundary, unhappy paths are where the real bugs hide, and a silent failure should always be made visible.',
     },
   },
+  {
+    id: 'fluffed',
+    title: 'Fluffed Sri Petaling: menu and WhatsApp ordering',
+    summary:
+      'The online menu for the café where I work. Customers browse the menu with photos, build their order and send it to the cashier on WhatsApp. No app to install, no payment system and no server.',
+    role: 'Built solo for the Sri Petaling outlet, and live on GitHub Pages. Staff update prices, sold-out items and specials in a single file.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'GitHub Pages', 'WhatsApp click-to-chat'],
+    highlights: [
+      'A blind box that shuffles the menu like a slot machine and picks a combo, plus a Shuffle button for every section.',
+      'An order sheet with add-ons, takeaway box fees and an automatic pint bundle discount.',
+      'A separate whole-cake page: size, postcard message, candles, and pick-up or delivery time slots.',
+      'Ordering opens and closes with the café hours in Malaysia time, and seasonal items and news banners appear and disappear by date.',
+    ],
+    media: {
+      cover: { src: fspCover, alt: 'Fluffed Sri Petaling menu on desktop: Christmas specials and the Let Fluffed pick button' },
+      phone: { src: fspPhone, alt: 'Blind box result on a phone: a waffle and a drink picked for the customer' },
+      video: fspVideo,
+      poster: fspPoster,
+    },
+    links: [
+      { label: 'Open the live menu', href: 'https://woodyl26.github.io/fluffed-sp/' },
+      { label: 'View code on GitHub', href: 'https://github.com/WoodyL26/fluffed-sp' },
+    ],
+    caseStudy: {
+      problem:
+        'The café takes orders on WhatsApp. The menu needed to turn a customer\'s picks into one clear, correctly priced message, work well on any phone, and be easy for staff to update without touching code.',
+      built:
+        'A static site in plain HTML, CSS and JavaScript. Everything about the menu (items, prices, add-ons, opening hours, news and seasonal dates) lives in menu.js. Pressing Send opens WhatsApp with the order already typed and addressed to the cashier.',
+      challenges: [
+        {
+          title: 'Knowing the time without a server',
+          text: 'Ordering is only switched on between opening and last order in Malaysia time, whatever time zone the phone is set to. Seasonal items, the Christmas section and the news banner use from and until dates, so they appear and disappear by themselves.',
+        },
+        {
+          title: 'Making the blind box fun but fair',
+          text: 'The cards spin and slow down like a wheel before revealing the pick. It never picks seasonal items, whole cakes, dine-in only or sold-out items, so every result can be ordered straight away.',
+        },
+        {
+          title: 'Cake orders work differently',
+          text: 'Whole cakes have their own page and order, so they never mix with café orders. Each cake gets its own date and time; slots run every 30 minutes, and today\'s slots start at least an hour ahead.',
+        },
+      ],
+      result: '',
+      // TODO: check this in your own words.
+      learned:
+        'Building for staff who do not code taught me that clear instructions and keeping every change in one file matter as much as the features customers see.',
+    },
+  },
 ]
 
 // "How I work with AI": one real story from the Notes app, told in three steps.
@@ -210,13 +262,13 @@ export const ai = {
 
 // "What I work with", set out like a café menu. Each item lists where I used it.
 // `where` names must match the `places` list exactly, so the highlight buttons work.
-export const places = ['CodeQuest', 'Notes', 'DagangAsia', 'Portfolio']
+export const places = ['CodeQuest', 'Notes', 'Fluffed menu', 'DagangAsia', 'Portfolio']
 export const skills = [
   {
     area: 'Frontend',
     items: [
-      { name: 'HTML and CSS', where: ['CodeQuest', 'Notes', 'Portfolio'] },
-      { name: 'JavaScript', where: ['CodeQuest', 'Notes', 'Portfolio'] },
+      { name: 'HTML and CSS', where: ['CodeQuest', 'Notes', 'Fluffed menu', 'Portfolio'] },
+      { name: 'JavaScript', where: ['CodeQuest', 'Notes', 'Fluffed menu', 'Portfolio'] },
       { name: 'Vue 3', where: ['Notes', 'DagangAsia', 'Portfolio'] },
       { name: 'Quasar', where: ['DagangAsia'] },
     ],
@@ -255,7 +307,8 @@ export const skills = [
   {
     area: 'Tools',
     items: [
-      { name: 'Git and GitHub', where: ['CodeQuest', 'Notes', 'Portfolio'] },
+      { name: 'Git and GitHub', where: ['CodeQuest', 'Notes', 'Fluffed menu', 'Portfolio'] },
+      { name: 'GitHub Pages', where: ['Fluffed menu', 'Portfolio'] },
       { name: 'Azure DevOps', where: ['DagangAsia'] },
       { name: 'Railway', where: ['Notes'] },
       { name: 'Claude', where: ['Notes', 'Portfolio'] },
